@@ -10016,3 +10016,10 @@ xBase:
   tm_scope: source.harbour
   ace_mode: text
   language_id: 421
+HOSC:
+  type: programming
+  color: "#4ed97a"
+  extensions:
+  - ".hosc"
+  tm_scope: none
+  ace_mode: text
